@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "sequential-cloze-es",
+  "name": "Sequential Cloze",
+  "author": "DerecksInferno",
+  "repoUrl": "https://github.com/DerecksInferno/remnote-sequential-cloze",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "theme": [],
+  "enableOnMobile": true,
+  "description": "Revela los clozes de un párrafo de a uno y en orden, sin volver a ocultarlos, y califica cada concepto por separado. Incluye Sequential Context para listas.",
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "ReadCreateModifyDelete"
+    }
+  ]
+}
